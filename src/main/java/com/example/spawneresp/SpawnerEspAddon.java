@@ -7,9 +7,7 @@ public class SpawnerEspAddon extends MeteorAddon {
     @Override
     public void onInitialize() {
        Modules.get().add(new SpawnerEsp());
-       Modules.get().add(new ExtraElytra());
        Modules.get().add(new SpawnerSilkTouch());
-       Modules.get().add(new MaceDmg());
     }
 
     @Override
