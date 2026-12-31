@@ -1,1 +1,4 @@
-*.html -linguist-detectable
+*.kts linguist-detectable=false
+*.bat linguist-detectable=false
+*.html linguist-detectable=false
+gradlew linguist-detectable=false
