@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "spawner addon",
+  "id": "spawneraddon",
   "version": "${version}",
   "name": "Spawner Addon",
   "description": "adds 2 modules for spawners",
