@@ -12,6 +12,6 @@ public class SpawnerEspAddon extends MeteorAddon {
 
     @Override
     public String getPackage() {
-        return "com.example.spawneresp";
+        return "spawneraddon";
     }
 }
